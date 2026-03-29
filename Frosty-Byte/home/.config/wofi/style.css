@@ -1,0 +1,25 @@
+* {
+    all:unset;
+    font-family: JetBrainsMono Nerd Font;
+    color: #D0D2CA;
+}
+
+window {
+    background-color: #00344c;
+}
+
+#outer-box {
+    padding: 10px;
+}
+#input {
+    border: 2px solid #b3e5fc;
+    margin: 10px;
+    padding: 10px;
+}
+#inner-box #entry {
+    margin-top: 10px;
+}
+#entry:selected {
+    padding: 5px;
+    background-color: #00141d;
+}

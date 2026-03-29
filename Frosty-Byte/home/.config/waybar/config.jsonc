@@ -1,0 +1,66 @@
+{
+    "reload_style_on_change": true,
+    "position": "top",
+    "height": 30,
+    "margin-bottom": 0,
+    "modules-left": ["custom/logo" , "hyprland/workspaces", "custom/warp"],
+    "modules-center": ["clock"],
+    "modules-right": ["hyprland/language","wireplumber", "memory", "battery", "cpu", "custom/poweroff"],
+    "spacing": 16,
+
+
+    "hyprland/language": {
+	"format": "󰌌 {short}"
+    },
+
+    "custom/poweroff": {
+        "format": "\uf011 {icon}",
+        "on-click": "poweroff"
+    },
+
+    "custom/warp" : {
+        "exec": "warp-cli status | grep -Po 'Disconnected|Connected|Connecting'",
+        "on-click": "sh ~/.scripts/warp-toggle.sh",
+        "interval": 2,
+        "format": "| 󰒃 Warp: {text} |"
+    },
+
+    "custom/logo": {
+        "format": "󰣇"
+    },
+
+    "clock": {
+        "format": "\udb81\udd1f {:%H:%M / %d.%m.%Y}",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+
+    "memory": {
+        "format": "\uefc5 {used:0.1f}G"
+    },
+
+    "cpu": {
+        "format": "\uf4bc {usage}%"
+    },
+
+    "wireplumber": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "󰝟 {volume}%",
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "format-icons": ["\uf026", "\uf027", "\uf028"]
+    },
+
+    "battery": {
+	"format": "{icon} {capacity}%",
+	"format-icons": {
+        "default": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "charging": ["󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+        }
+    },
+
+    "hyprland/workspaces": {
+        "persistent-workspaces": {
+            "*": 5
+        }
+    }
+
+}

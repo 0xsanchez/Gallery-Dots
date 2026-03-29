@@ -1,0 +1,43 @@
+* {
+    all: unset;
+    font-family: "JetBrains Mono Nerd Font";
+    font-size: 14px;
+    color: #D0D2CA;
+}
+
+window#waybar {
+    background-color: #021c28;
+    font-weight: 600;
+}
+
+#custom-poweroff {
+    margin-right: 10px;
+}
+#custom-logo {
+    margin-left: 14px;
+    font-size: 18px;
+}
+
+#workspaces {
+    padding: 5px 0;
+}
+#workspaces button {
+    padding: 0 12px;
+    border-radius: 2px;
+}
+#workspaces button label {
+    transition: all ease 200ms;
+}
+#workspaces button:hover {
+    background-color: #6991b5;
+}
+#workspaces button.active {
+    background-color: #6991b5;
+}
+
+tooltip {
+    background-color: #212732;
+    border-radius: 4px;
+    font-family: "monospace";
+    font-size: 14px;
+}
